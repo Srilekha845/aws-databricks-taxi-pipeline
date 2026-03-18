@@ -16,8 +16,8 @@ print("Downloaded dataset")
 # Upload to S3
 s3 = boto3.client(
     's3',
-    aws_access_key_id='AKIAYIEWOBLGYCJIPHFJ',
-    aws_secret_access_key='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'
+    aws_access_key_id='****',
+    aws_secret_access_key='**/'
 )
 
 s3.upload_file(
@@ -34,8 +34,8 @@ import requests
 
 s3 = boto3.client(
     's3',
-    aws_access_key_id='AKIAYIEWOBLGYCJIPHFJ',
-    aws_secret_access_key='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'
+    aws_access_key_id='***',
+    aws_secret_access_key='***/'
 )
 
 for month in range(1,4):
